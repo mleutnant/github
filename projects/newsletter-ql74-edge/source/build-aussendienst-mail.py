@@ -14,8 +14,8 @@ out = here.parent / 'renders' / 'aussendienst'
 out.mkdir(parents=True, exist_ok=True)
 
 SUBJECT = 'Wie besprochen: Infos zur QuinLine® 74 Edge'
-LINK = ('https://schmidt-boke.de/de/quinline-74-edge-ab-sofort-bestellbar/'
-        '?utm_source=aussendienst&utm_medium=email&utm_campaign=ql74-edge')
+LINK = ('https://schmidt-boke.de/de/produkte/system-quinline-74/'
+        '?utm_source=aussendienst&utm_medium=email&utm_campaign=ql74-edge#edge')
 CID = 'render-edge@schmidt-boke.de'
 
 # Produktbild: freigestelltes Rendering auf Weiß, 560 px breit (angezeigt mit 280 px)

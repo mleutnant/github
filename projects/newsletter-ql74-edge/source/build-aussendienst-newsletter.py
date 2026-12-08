@@ -15,8 +15,8 @@ out = renders / 'aussendienst'
 out.mkdir(parents=True, exist_ok=True)
 
 SUBJECT = 'Wie besprochen: Infos zur QuinLine® 74 Edge'
-LINK = ('https://schmidt-boke.de/de/quinline-74-edge-ab-sofort-bestellbar/'
-        '?utm_source=aussendienst&utm_medium=email&utm_campaign=ql74-edge')
+LINK = ('https://schmidt-boke.de/de/produkte/system-quinline-74/'
+        '?utm_source=aussendienst&utm_medium=email&utm_campaign=ql74-edge#edge')
 
 IMAGES = {  # Datei -> Content-ID im Outlook-Entwurf
     'keyvisual-ql74-edge.jpg': 'keyvisual-edge@schmidt-boke.de',
